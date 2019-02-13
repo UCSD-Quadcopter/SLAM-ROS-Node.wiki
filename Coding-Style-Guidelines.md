@@ -2,6 +2,7 @@
 Coding guidelines for this project will follow the [CppCoreGuidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md) set by Bjarne Stroustrup and Herb Sutter. It's pretty extensive but [here](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md#S-naming) is the relevant section on naming, etc.
 There are a few points open for customization that will be specified here:
 - the mixed bracket style in the guide is confusing, imma enforce my style here and have people indent after function/method definitions.
+- functions and classes should be named all lowercase using an underscore to separate words
 - private member variables should have a trailing underscore
 
 Also, a few things to clarify:
