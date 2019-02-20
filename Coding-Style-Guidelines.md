@@ -6,7 +6,7 @@ There are a few points open for customization that will be specified here:
 - private member variables should have a trailing underscore
 
 Also, a few things to clarify:
-- function definitions should be specified in a header file (.h), while implementations should be defined in source (.cpp) files.
+- function and class definitions should be specified in a header file (.h), while implementations should be defined in source (.cpp) files.
 - *general const checks:* mark methods that do not modify the state of its object and parameters that are not meant to be changed as const.
 
 ### Project organization
