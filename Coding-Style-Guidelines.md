@@ -8,3 +8,8 @@ There are a few points open for customization that will be specified here:
 Also, a few things to clarify:
 - function definitions should be specified in a header file (.h), while implementations should be defined in source (.cpp) files.
 - *general const checks:* mark methods that do not modify the state of its object and parameters that are not meant to be changed as const.
+
+### Project organization
+- Please add the code for your ROS node in a separate branch with the branch name in the format <node name>_node
+- The root directory for your git repo will be your catkin_ws folder
+- Merging will be an absolute clusterfuck but it will end up being my problem in the end so don't worry about it now
